@@ -1,7 +1,7 @@
 # Hi, I'm Charly 👋
 
 <p align="center">
-  <img src="https://i.pinimg.com/1200x/b5/b4/66/b5b4667f8fff7fc46a3ea9effc0b27d0.jpg">
+  <img src="https://i.pinimg.com/1200x/56/25/1b/56251b00b8fb6cc27b367561489a29d9.jpg">
 </p>  
 
 ## 🌐 Socials:
